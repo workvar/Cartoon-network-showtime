@@ -6,3 +6,152 @@ body {
 .subpage-wrapper h1 {
   color: var(--cn-pink);
 }
+
+.small-img{
+  width: 700px;
+  height: auto;
+}
+
+
+/* ========== CHARACTERS SECTION ========== */
+.characters-section {
+    max-width: 1300px;
+    margin: 60px auto;
+    padding: 0 24px;
+}
+
+.characters-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.character-card {
+    background: var(--cn-card-bg);
+    border: var(--border-heavy);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-pop);
+    overflow: hidden;
+    text-align: center;
+    transition: var(--transition-fast);
+}
+
+.character-card:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--cn-pink);
+}
+
+
+.character-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    color: var(--cn-white);
+    margin: 16px 14px 4px 14px;
+    text-transform: uppercase;
+}
+
+.character-img-box {
+    width: 100%;
+    height: 220px;
+    background: linear-gradient(135deg, #2d002e, #0f001a);
+    overflow: hidden;
+    border-bottom: var(--border-thick);
+}
+
+.character-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.character-role {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--cn-pink);
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.character-desc {
+    font-size: 0.88rem;
+    color: rgba(255, 255, 255, 0.7);
+    padding: 0 18px 20px 18px;
+    line-height: 1.45;
+}
+
+
+/* ========== SECTION HEADINGS ========== */
+.section-heading {
+    font-family: var(--font-heading);
+    font-size: 2.2rem;
+    color: var(--cn-white);
+    text-shadow: 3px 3px 0px var(--cn-black);
+    text-align: center;
+    margin-bottom: 32px;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+
+/* ========== EPISODES SECTION ========== */
+.episodes-section {
+  max-width: 1300px;
+  margin: 60px auto;
+  padding: 0 24px;
+}
+
+.episodes-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.episode-card {
+  background: var(--cn-card-bg);
+  border: var(--border-heavy);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-pop);
+  overflow: hidden;
+  transition: var(--transition-fast);
+}
+
+.episode-card:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--cn-pink);
+}
+
+.episode-content {
+  padding: 24px 28px;
+}
+
+.episode-card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  color: var(--cn-white);
+  margin: 0 0 12px 0;
+  text-transform: uppercase;
+}
+
+.episode-desc {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.episode-duration {
+  display: inline-block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--cn-pink);
+  background: rgba(255, 105, 180, 0.15);
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(255, 105, 180, 0.3);
+}
