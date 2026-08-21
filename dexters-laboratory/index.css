@@ -762,6 +762,26 @@ body {
   background: var(--dex-accent);
   color: #000;
 }
+
+.dex-footer {
+  padding: 60px 16px;
+  background: #0d1117;
+  border-top: 2px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+}
+.dex-footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.dex-footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
 .dex-footer-brand {
   display: flex;
   align-items: center;
