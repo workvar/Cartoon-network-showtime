@@ -1,8 +1,29 @@
-/* Styles specific to Johnny Bravo page */
 body {
-  background-color: #241600;
+  background-color: #f8d809be;
+  text-align: center;
+  color: #000;
 }
 
 .subpage-wrapper h1 {
   color: var(--cn-yellow);
+  text-align: center;
+}
+
+.subpage-wrapper h2 {
+  text-align: center;
+  color: #000;
+}
+
+.subpage-wrapper > a[href*="youtu.be"] {
+  display: block !important;
+  width: fit-content;
+  margin: 20px auto;
+}
+
+video {
+  display: block;
+  width: 800px;
+  max-width: 90%;
+  height: auto;
+  margin: 0 auto;
 }
